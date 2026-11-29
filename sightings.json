@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T03:21:27+00:00",
- "total": 305,
+ "generated_at": "2026-11-29T17:27:46+00:00",
+ "total": 313,
  "sightings": [
   {
    "date": "2026-11-20",
@@ -3267,6 +3267,22 @@
    "hash": "329c5c02b3bfef3f985fe04fdb2491cb"
   },
   {
+   "date": "2024-11-04",
+   "location": "山中湖村 山中地区",
+   "area": "山中地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.16）",
+   "source": "山中湖村",
+   "lat": 35.434,
+   "lng": 138.845,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "c2e57c8dfb466519308a30d4d014976c"
+  },
+  {
    "date": "2024-10-31",
    "location": "富士吉田市 新西原地内",
    "area": "新西原地内",
@@ -3329,6 +3345,22 @@
    "municipality": "富士河口湖町",
    "notes": "環境: 道路／対応: 関 よ係 り機 注関 意へ 喚情 起報 、提 現供 地、 周防 辺災 の無 見線 回にり／位置は地区の代表点（おおよそ）",
    "hash": "5b211e833c1bab1593bf137f0be2d190"
+  },
+  {
+   "date": "2024-10-22",
+   "location": "山中湖村 平野地区",
+   "area": "平野地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.15）",
+   "source": "山中湖村",
+   "lat": 35.43,
+   "lng": 138.917,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "f7e68a24293071d0ba64b33056e44fba"
   },
   {
    "date": "2024-10-21",
@@ -3489,6 +3521,22 @@
    "municipality": "山中湖村",
    "notes": "環境: 山林に面した別荘地／対応: 猟友会に巡回依頼、村HPおよび防災アプリにマップ掲載、防災無線により注意喚起／位置は村の地図のピン（おおよそ）",
    "hash": "0996544a70faca135f79292f3ad688bd"
+  },
+  {
+   "date": "2024-09-24",
+   "location": "山中湖村 平野地区",
+   "area": "平野地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.13）",
+   "source": "山中湖村",
+   "lat": 35.437,
+   "lng": 138.869,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "157f595ccd08360518f59e12a4c47d59"
   },
   {
    "date": "2024-09-18",
@@ -3891,6 +3939,22 @@
    "hash": "f2188527790623410e037a1e99309bda"
   },
   {
+   "date": "2024-07-20",
+   "location": "山中湖村 平野地区",
+   "area": "平野地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.10）",
+   "source": "山中湖村",
+   "lat": 35.433,
+   "lng": 138.869,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "da1fa83930d1dfc521666f4ff66c1a76"
+  },
+  {
    "date": "2024-07-08",
    "location": "富士河口湖町 大石地内",
    "area": "大石地内",
@@ -4179,6 +4243,22 @@
    "hash": "8da83cd56ad810eeca06d01bd2fe2f84"
   },
   {
+   "date": "2024-06-30",
+   "location": "山中湖村 平野地区",
+   "area": "平野地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.8）",
+   "source": "山中湖村",
+   "lat": 35.395,
+   "lng": 138.863,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "ea5a978eef5bd88b05c0de784c44cd92"
+  },
+  {
    "date": "2024-06-29",
    "location": "富士河口湖町 大石地内",
    "area": "大石地内",
@@ -4241,6 +4321,22 @@
    "municipality": "山中湖村",
    "notes": "環境: 別荘地内／対応: 村 猟内 友放 会送 にに よよ るる パ注 ト意 ロ喚 ー起ル／位置は村の地図のピン（おおよそ）",
    "hash": "55431133b107d31ac94862f7fd2fc728"
+  },
+  {
+   "date": "2024-06-28",
+   "location": "山中湖村 平野地区",
+   "area": "平野地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.7）",
+   "source": "山中湖村",
+   "lat": 35.436,
+   "lng": 138.876,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "4c45a1388ee0e0f750da07b3d163022b"
   },
   {
    "date": "2024-06-27",
@@ -4675,6 +4771,22 @@
    "hash": "841068c2abf812f96ca4639274047411"
   },
   {
+   "date": "2024-06-12",
+   "location": "山中湖村 山中地区",
+   "area": "山中地区",
+   "detail": "山中湖村の目撃情報地図に掲載（No.6）",
+   "source": "山中湖村",
+   "lat": 35.415,
+   "lng": 138.853,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "2731d322722884f590095c8d74715d9d"
+  },
+  {
    "date": "2024-06-10",
    "location": "忍野村 忍草地内",
    "area": "忍草地内",
@@ -4849,6 +4961,22 @@
    "municipality": "山中湖村",
    "notes": "環境: 山林／対応: 放送で注意喚起。／位置は村の地図のピン（おおよそ）",
    "hash": "82346ef96b1331a8ccfcac5a9c7e5635"
+  },
+  {
+   "date": "2024-05-11",
+   "location": "山中湖村 村内",
+   "area": "村内",
+   "detail": "山中湖村の目撃情報地図に掲載（No.4）",
+   "source": "山中湖村",
+   "lat": 35.442,
+   "lng": 138.893,
+   "count": 1,
+   "bear_type": "",
+   "verified": 1,
+   "source_url": "https://www.vill.yamanakako.lg.jp/info/1596",
+   "municipality": "山中湖村",
+   "notes": "位置は村の地図のピン（おおよそ）",
+   "hash": "c096ce6f61a23c9de110da6b42b5deb8"
   },
   {
    "date": "2024-04-14",
