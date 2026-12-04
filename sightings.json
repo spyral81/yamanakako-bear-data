@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T17:27:46+00:00",
- "total": 313,
+ "generated_at": "2026-12-04T10:30:58+00:00",
+ "total": 315,
  "sightings": [
   {
    "date": "2026-11-20",
@@ -33,6 +33,38 @@
    "municipality": "富士河口湖町",
    "notes": "環境: 山間部の畑／対応: 猟友会で花火をうちあげた／位置は地区の代表点（おおよそ）",
    "hash": "585f38415caccbd17e13b19a8efa7085"
+  },
+  {
+   "date": "2026-11-14",
+   "location": "富士吉田市 小明見地内",
+   "area": "小明見地内",
+   "detail": "8:30頃 墓地にて作業中に物音がしたため、その方向を見たところ山林に逃げていくクマを目撃。",
+   "source": "山梨県",
+   "lat": 35.48612,
+   "lng": 138.80507,
+   "count": 1,
+   "bear_type": "オトナ",
+   "verified": 1,
+   "source_url": "https://www.pref.yamanashi.jp/shizen/kuma2.html",
+   "municipality": "富士吉田市",
+   "notes": "環境: 山中の遊歩道／対応: 市職員・猟友会によるパトロール・追払い。／位置は地区の代表点（おおよそ）",
+   "hash": "a5ec4d979613e6dcc943b950216a0adc"
+  },
+  {
+   "date": "2026-11-12",
+   "location": "富士吉田市 新町地内",
+   "area": "新町地内",
+   "detail": "22:30頃 側道上にクマを1頭目撃。西桂町方面へ歩いていた。",
+   "source": "山梨県",
+   "lat": 35.48711,
+   "lng": 138.80558,
+   "count": 1,
+   "bear_type": "オトナ",
+   "verified": 1,
+   "source_url": "https://www.pref.yamanashi.jp/shizen/kuma2.html",
+   "municipality": "富士吉田市",
+   "notes": "環境: 山際の住宅地／対応: 市職員・警察によるパトロール。／位置は地区の代表点（おおよそ）",
+   "hash": "b63db2edc75acf975d5c6563259a1393"
   },
   {
    "date": "2026-11-08",
