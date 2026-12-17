@@ -1,5 +1,7 @@
 # 山中湖村と周辺のクマ出没・目撃情報（整理データ）
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=fuji-bear-sightings)
+
 `sightings.json` は、次の公表情報を整理したものです（1日2回更新）。
 
 - 山梨県「ツキノワグマ出没に対する注意について」の出没・目撃情報一覧 https://www.pref.yamanashi.jp/shizen/kuma2.html
